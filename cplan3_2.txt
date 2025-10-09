@@ -1,0 +1,36 @@
+Carousel Plan:
+```json
+[
+    {
+        "Slide Title": "Reflect on Your Relationships",
+        "Subtext": "Unpack the emotional baggage and discover what truly nourishes you.",
+        "Visual suggestion": "A colorful suitcase filled with memories, with some items glowing and others fading."
+    },
+    {
+        "Slide Title": "Awareness is Key",
+        "Subtext": "Shine a light on your behaviors and their impact on love.",
+        "Visual suggestion": "A friendly flashlight illuminating the shadows of a couple, revealing hidden emotions."
+    },
+    {
+        "Slide Title": "Set Your Boundaries",
+        "Subtext": "Build a protective fence around your heart for healthier connections.",
+        "Visual suggestion": "A vibrant garden surrounded by a glowing, colorful fence, with flowers thriving inside."
+    },
+    {
+        "Slide Title": "Communicate Openly",
+        "Subtext": "Let your feelings flow like a river; honesty is the best policy.",
+        "Visual suggestion": "A flowing river with floating messages in bottles, each representing different emotions."
+    },
+    {
+        "Slide Title": "Seek Healthy Connections",
+        "Subtext": "Find your tribe; create bonds that uplift and inspire.",
+        "Visual suggestion": "A colorful constellation of stars, each representing a supportive relationship."
+    },
+    {
+        "Slide Title": "Prioritize Emotional Well-Being",
+        "Subtext": "Embrace your growth journey; it’s okay to feel challenged.",
+        "Visual suggestion": "A vibrant tree growing taller, with leaves representing personal growth and resilience."
+    }
+]
+```
+

@@ -1,0 +1,40 @@
+Carousel Plan:
+Here's the output in the requested format:
+
+```json
+[
+    {
+        "slide_title": "Reflect on Relationships",
+        "subtext": "Dive into your connections and discover what truly fuels your spirit.",
+        "visual_suggestion": "A character resembling a wise old tree, symbolizing growth and introspection."
+    },
+    {
+        "slide_title": "Increase Self-Awareness",
+        "subtext": "Awaken your inner voice to understand your needs and express them.",
+        "visual_suggestion": "A bright light bulb character, representing enlightenment and self-discovery."
+    },
+    {
+        "slide_title": "Establish Boundaries",
+        "subtext": "Create your personal shield to protect your integrity and peace.",
+        "visual_suggestion": "A colorful superhero character with a shield, depicting strength and resilience."
+    },
+    {
+        "slide_title": "Communicate Openly",
+        "subtext": "Share your truth and foster deeper connections with honest dialogue.",
+        "visual_suggestion": "A friendly chat bubble character, symbolizing open communication and connection."
+    },
+    {
+        "slide_title": "Seek Healthy Connections",
+        "subtext": "Surround yourself with supportive partners who uplift and empower you.",
+        "visual_suggestion": "A joyful sun character shining brightly, representing warmth and positive relationships."
+    },
+    {
+        "slide_title": "Prioritize Emotional Well-Being",
+        "subtext": "Nurture your emotional health and embrace growth in your relationships.",
+        "visual_suggestion": "A soft, nurturing cloud character, symbolizing comfort and emotional support."
+    }
+]
+``` 
+
+This JSON structure allows for easy iteration over each slide in a carousel format, capturing the essence of each call to action in a visually engaging way.
+
