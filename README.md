@@ -11,7 +11,9 @@
 Why 
 
 Information Overload if not bounded - ex: Attention Span 
+
 Architectural inductive bias (aka inherent structural bias)
+
 Structured Memory - Compression and prioritization - ex:  summarization, or hierarchical representations (i.e. chapter, page, paragraph, sentence etc ) 
 
 
